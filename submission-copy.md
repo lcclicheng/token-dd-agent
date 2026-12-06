@@ -7,8 +7,8 @@ Token Due-Diligence Agent
 
 ## Team / contact
 - Builder: Ernest Li
-- X handle: [@YOUR_X_HANDLE]
-- GitHub repo: [PASTE PUBLIC REPO URL]
+- X handle: [@rillvela](https://x.com/rillvela)
+- GitHub repo: https://github.com/lcclicheng/token-dd-agent
 - Live demo: the repo itself (CLI agent) + example memos in `examples/`; demo video: [PASTE VIDEO URL]
 
 ## One-line description
