@@ -9,7 +9,7 @@ Token Due-Diligence Agent
 - Builder: Ernest Li
 - X handle: [@rillvela](https://x.com/rillvela)
 - GitHub repo: https://github.com/lcclicheng/token-dd-agent
-- Live demo: the repo itself (CLI agent) + example memos in `examples/`; demo video: [PASTE VIDEO URL]
+- Live demo: the repo itself (CLI agent) + example memos in `examples/`; demo video: https://www.youtube.com/watch?v=LOyVxyc3MI0
 
 ## One-line description
 An agent that produces an auditable due-diligence memo for any token — every figure cited to the CoinGecko endpoint behind it, plus a direct Solana RPC check for mint/freeze authority risk.
