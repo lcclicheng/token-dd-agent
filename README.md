@@ -14,7 +14,7 @@ Built for the **CoinGecko × Superteam "Long Tail" Hackathon — AI Agents
 track** (December 2026). Project built from scratch during the hackathon
 window (from 1 Dec 2026).
 
-![Demo placeholder — replace with a screenshot, see “Screenshots” below](docs/screenshot-1.png)
+**Demo video (1:55):** https://www.youtube.com/watch?v=LOyVxyc3MI0
 
 ## Quick start (judges: this is all you need)
 
@@ -125,23 +125,26 @@ examples/      memos from real live runs against the free API
 
 ```bash
 PYTHONPATH=src python -m unittest discover -s tests -v
-# 9 tests, all offline (mock CoinGecko/RPC clients), covering:
+# 10 tests, all offline (mock CoinGecko/RPC clients), covering:
 # volatility + daily-close collapsing, authority/concentration flags,
 # memo source citations, and explicit data-gap reporting.
 ```
 
 ## Screenshots
 
-The submission needs 2–4 screenshots. Placeholders expected at:
+Rendered from real live runs (Analyst key, 8 Dec 2026):
 
-- `docs/screenshot-1.png` — terminal running `--coin solana`, memo path printed
-- `docs/screenshot-2.png` — the rendered HTML memo (open `out/memo-solana.html`)
-- `docs/screenshot-3.png` — the Risk flags + Data gaps sections of a mint memo
-- `docs/screenshot-4.png` (optional) — side-by-side Markdown memo in an editor
+- Terminal: the agent run on the JUP mint, memo paths printed, key figures
+  and the MEDIUM holder-concentration flag visible.
+- Memo (HTML): JUP key figures — onchain price $0.20, market cap
+  $671,311,643, total reserve $3,165,382, largest holder 24.78%,
+  mint/freeze authority both none.
+- Memo detail: top JUP pools by reserve, risk flags, and the Data gaps
+  section ("None: every planned endpoint returned data").
+- Tests: `python -m unittest discover -s tests -v` — 10 tests, all passing.
 
-To capture: run the Quick start commands, open the HTML memo in a browser,
-and screenshot the terminal + memo. Replace the placeholder files with the
-real PNGs (same filenames) before submitting.
+The full memos behind these shots are committed under `examples/`
+(`memo-mint-JUPyiwrY.md` / `.html`, refreshed from the 8 Dec 2026 live run).
 
 ## Known limitations (stated honestly)
 
